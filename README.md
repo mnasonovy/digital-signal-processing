@@ -16,11 +16,20 @@
 
 ---
 
-[Ведомость](https://docs.google.com/spreadsheets/d/17PS6mUucyjod_UMMxiv8EB-hi8mGMPF2xkoAMAccDEk/edit?usp=sharing)
+## Ведомость успеваемости
 
-[Учебное пособие](Учебное%20пособие.pdf)
+Актуальная ведомость по дисциплине доступна по ссылке:  
+🔗 **[Ведомость](https://docs.google.com/spreadsheets/d/17PS6mUucyjod_UMMxiv8EB-hi8mGMPF2xkoAMAccDEk/edit?usp=sharing)**
 
 ---
+
+## Учебное пособие
+
+Методические материалы и теоретическая часть курса:  
+📘 **[Учебное пособие](Учебное%20пособие.pdf)**
+
+---
+
 
 ## Лабораторные работы
 
